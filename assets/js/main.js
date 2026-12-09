@@ -2,7 +2,7 @@
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const MAIL = 'moritz.kottmus1234@gmail.com';
+  const MAIL = 'g3t.flowly@gmail.com';
   const PHONE_HTML = '<a href="tel:+4917624217499">0176 24217499</a>';
 
   /* Header beim Scrollen */
